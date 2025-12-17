@@ -2,9 +2,6 @@ LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
 use IEEE.std_logic_unsigned.all;
 
--- Uncomment the following library declaration if using
--- arithmetic functions with Signed or Unsigned values
---USE ieee.numeric_std.ALL;
  
 ENTITY tb_ALU IS
 END tb_ALU;
